@@ -234,15 +234,25 @@ app.post('/reply', async (req, res) => {
 
   // --- Push értesítés ntfy.sh-n keresztül ---
   try {
+    // Headerben csak ASCII mehet, ékezetmentesítünk
+    const tisztaSzoveg = szoveg
+      .replace(/♥/g, '<3')
+      .replace(/✿/g, '*')
+      .replace(/á/g,'a').replace(/é/g,'e').replace(/í/g,'i')
+      .replace(/ó/g,'o').replace(/ö/g,'o').replace(/ő/g,'o')
+      .replace(/ú/g,'u').replace(/ü/g,'u').replace(/ű/g,'u')
+      .replace(/Á/g,'A').replace(/É/g,'E').replace(/Í/g,'I')
+      .replace(/Ó/g,'O').replace(/Ö/g,'O').replace(/Ő/g,'O')
+      .replace(/Ú/g,'U').replace(/Ü/g,'U').replace(/Ű/g,'U');
     const response = await fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
       method: 'POST',
       headers: {
-        'Title': '♥ Anyukád visszajelzett!',
+        'Title': 'Anyukad visszajelzett! <3',
         'Priority': 'high',
         'Tags': 'heart,tada',
-        'Content-Type': 'text/plain; charset=utf-8',
+        'Content-Type': 'text/plain',
       },
-      body: szoveg,
+      body: tisztaSzoveg,
     });
     if (response.ok) {
       console.log('[reply] Push értesítés elküldve ntfy.sh-ra');
