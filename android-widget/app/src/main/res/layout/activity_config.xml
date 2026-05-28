@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A0828">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="♥ Mama Kijelző"
+            android:textColor="#FFD700"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Widget beállítások"
+            android:textColor="#9060A8"
+            android:textSize="14sp"
+            android:layout_marginBottom="36dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Backend URL (Railway / Render link)"
+            android:textColor="#C0A0D0"
+            android:textSize="13sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/et_backend_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="https://mama-kijelzo.railway.app"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#504060"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:layout_marginBottom="20dp"
+            android:inputType="textUri"
+            android:singleLine="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A te neved (ki küldi az üzenetet)"
+            android:textColor="#C0A0D0"
+            android:textSize="13sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/et_sajat_nev"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="A fiad"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#504060"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:layout_marginBottom="36dp"
+            android:inputType="textPersonName"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mentés &amp; widget aktiválása"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="@drawable/btn_love_bg"
+            android:padding="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A widgetet a mentés után adj hozzá a kezdőképernyőhöz:\nHossz nyomás → Widgetek → Mama Kijelző"
+            android:textColor="#604878"
+            android:textSize="12sp"
+            android:layout_marginTop="20dp"
+            android:gravity="center" />
+
+    </LinearLayout>
+</ScrollView>

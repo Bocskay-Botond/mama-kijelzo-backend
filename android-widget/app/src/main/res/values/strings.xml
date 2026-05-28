@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mama Kijelző</string>
+    <string name="widget_title">♥ MAMA KIJELZŐ</string>
+    <string name="widget_description">Szeretlek üzenet küldése és anyukád visszajelzéseinek megtekintése</string>
+    <string name="btn_send_love">♥ Szeretlek!</string>
+    <string name="no_reply">Még nincs visszajelzés…</string>
+    <string name="refresh">Frissítés</string>
+</resources>

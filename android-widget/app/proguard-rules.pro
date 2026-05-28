@@ -1,0 +1,1 @@
+-keep class hu.bocskay.mamawidget.** { *; }
